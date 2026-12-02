@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23493c">
+<title>慕尼黑採購・瑞士自炊行動清單｜2027 德瑞義 6 人團</title>
+<style>
+:root{
+  --pine:#23493c; --pine-2:#2f5d4c; --pine-3:#3d7360;
+  --cream:#faf7f1; --paper:#fffdf9; --ink:#1e2a24; --ink-2:#4b5a51;
+  --muted:#8a958d; --line:#e4ddcf; --terra:#b4562f; --terra-soft:#f6e7de;
+  --gold:#b8933a; --steel:#3f6076; --steel-soft:#e4edf2; --pine-soft:#e6efea;
+  --shadow:0 1px 2px rgba(30,42,36,.05), 0 8px 24px -12px rgba(30,42,36,.18);
+  --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Hiragino Sans CNS","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.75;letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:"Noto Serif TC","Songti TC",Georgia,"PingFang TC",serif;font-weight:700;line-height:1.35;margin:0;letter-spacing:.02em}
+p{margin:0}
+a{color:var(--pine-3)}
+button{font-family:inherit}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;
+  padding:10px 16px;background:rgba(250,247,241,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .brand{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+.topbar .dot{width:7px;height:7px;border-radius:50%;background:var(--terra);flex:none}
+.topbar .spacer{flex:1}
+.home-btn{
+  display:none;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);
+  color:var(--ink-2);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;
+}
+.home-btn:hover{border-color:var(--pine-3);color:var(--pine)}
+
+/* ---------- layout ---------- */
+main{max-width:1000px;margin:0 auto;padding:0 16px 64px}
+.view{display:none;animation:rise .35s ease both}
+.view.active{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- hero ---------- */
+.hero{
+  margin:18px 0 22px;padding:30px 24px 26px;border-radius:22px;color:#f4f1e8;
+  background:
+    radial-gradient(120% 90% at 88% 8%, rgba(184,147,58,.30), transparent 58%),
+    radial-gradient(90% 80% at 0% 100%, rgba(61,115,96,.55), transparent 60%),
+    linear-gradient(160deg,#23493c 0%,#1b3a30 62%,#162e26 100%);
+  box-shadow:0 18px 40px -24px rgba(27,58,48,.9);position:relative;overflow:hidden;
+}
+.hero:after{
+  content:"";position:absolute;right:-60px;top:-70px;width:230px;height:230px;border-radius:50%;
+  border:1px solid rgba(244,241,232,.16);
+}
+.hero .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#cbbf9d;margin-bottom:10px}
+.hero h1{font-size:clamp(24px,5.2vw,34px);color:#fffdf6;letter-spacing:.03em}
+.hero .sub{margin-top:10px;font-size:14.5px;color:#d8d2c2;max-width:44em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{
+  font-size:12.5px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.18);color:#efece1;
+}
+.chip b{color:#fff;font-weight:600}
+
+/* ---------- section ---------- */
+.section{padding-top:8px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:26px 0 14px;flex-wrap:wrap}
+.sec-head h2{font-size:22px}
+.sec-head .no{
+  font-family:Georgia,serif;font-size:12px;letter-spacing:.16em;color:var(--gold);
+  border:1px solid rgba(184,147,58,.45);border-radius:6px;padding:2px 8px;
+}
+.lede{color:var(--ink-2);font-size:15px;max-width:52em;margin-bottom:16px}
+.lede strong{color:var(--ink);font-weight:600}
+
+/* ---------- menu cards (home) ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:14px}
+.mcard{
+  display:block;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;box-shadow:var(--shadow);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;position:relative;
+}
+.mcard:hover{transform:translateY(-3px);border-color:#cfc6b3;box-shadow:0 14px 30px -18px rgba(30,42,36,.45)}
+.mcard .num{
+  font-family:Georgia,serif;font-size:12px;letter-spacing:.14em;color:var(--muted);
+}
+.mcard h3{font-size:18px;margin:6px 0 6px}
+.mcard p{font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.mcard .meta{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);padding-right:22px}
+.mcard .meta span{border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.mcard .arrow{position:absolute;right:18px;bottom:16px;color:#c3bba9;font-size:18px}
+.mcard.t1{border-top:3px solid var(--terra)}
+.mcard.t2{border-top:3px solid var(--pine-3)}
+.mcard.t3{border-top:3px solid var(--steel)}
+.mcard.t4{border-top:3px solid var(--gold)}
+.mcard.t5{border-top:3px solid #7a6a8a}
+
+/* ---------- generic blocks ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card h4{font-size:15px;margin:16px 0 6px}
+.note{
+  border-left:3px solid var(--terra);background:var(--terra-soft);border-radius:0 12px 12px 0;
+  padding:14px 16px;font-size:13.5px;color:#5c3a29;margin:14px 0;
+}
+.note.blue{border-left-color:var(--steel);background:var(--steel-soft);color:#2c4553}
+.note.green{border-left-color:var(--pine-3);background:var(--pine-soft);color:#22453a}
+.note b{color:inherit}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:6px;background:#f0ece2;color:#6b6455;margin:2px 4px 2px 0}
+.tag.hot{background:#fbe6dd;color:#a34d29}
+.tag.cold{background:#e2eef3;color:#35596b}
+
+/* ---------- markets ---------- */
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.mk-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;position:relative;box-shadow:var(--shadow)}
+.mk-item .flag{position:absolute;top:0;left:18px;transform:translateY(-50%);font-size:10.5px;letter-spacing:.1em;background:var(--pine);color:#fff;padding:2px 9px;border-radius:999px}
+.mk-item .flag.ch{background:var(--steel)}
+.mk-item h4{font-size:16px;margin:2px 0 2px;font-family:"Noto Serif TC",serif}
+.mk-item .addr{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.kv{font-size:12.8px;color:var(--ink-2);display:flex;gap:6px;margin:2px 0}
+.kv .k{color:var(--muted);flex:none;width:4.6em}
+.mk-item ul{margin:8px 0 0;padding-left:1.1em;font-size:13px;color:var(--ink-2)}
+.mk-item ul li{margin:3px 0}
+.mk-item .tip{margin-top:10px;font-size:12.5px;background:#f6f2e8;border-radius:8px;padding:8px 10px;color:#5f5847}
+
+/* ---------- checklist ---------- */
+.progress-wrap{position:sticky;top:52px;z-index:30;background:rgba(250,247,241,.95);backdrop-filter:blur(8px);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.progress{display:flex;align-items:center;gap:12px;font-size:12.5px;color:var(--ink-2)}
+.bar{flex:1;height:8px;border-radius:99px;background:#e8e1d2;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pine-3),var(--pine));transition:width .3s ease}
+.batch{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow)}
+.batch-head{display:flex;align-items:center;gap:10px;padding:13px 16px;background:#f7f3ea;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.batch-head .when{font-family:Georgia,serif;font-size:12px;letter-spacing:.08em;color:#fff;background:var(--terra);border-radius:6px;padding:2px 8px}
+.batch-head .when.ch{background:var(--steel)}
+.batch-head .where{font-size:13.5px;font-weight:600}
+.batch-head .cnt{margin-left:auto;font-size:12px;color:var(--muted)}
+.item{display:flex;align-items:flex-start;gap:11px;padding:9px 16px;border-bottom:1px dashed #ece5d7;cursor:pointer}
+.item:last-child{border-bottom:none}
+.item:hover{background:#fcfaf4}
+.item input{appearance:none;-webkit-appearance:none;width:19px;height:19px;border:1.5px solid #c9c1ae;border-radius:5px;margin-top:4px;flex:none;background:#fff;position:relative;cursor:pointer;transition:all .15s}
+.item input:checked{background:var(--pine);border-color:var(--pine)}
+.item input:checked:after{content:"";position:absolute;left:6px;top:2px;width:4px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.item .nm{flex:1;font-size:14px;min-width:0}
+.item .nm em{font-style:normal;display:block;font-size:11.8px;color:var(--muted);line-height:1.5}
+.item .qty{font-size:12.5px;color:var(--ink-2);flex:none;text-align:right;min-width:5.5em}
+.item .pr{font-size:12px;color:var(--muted);flex:none;width:4.2em;text-align:right}
+.item.done .nm{color:#a9b1aa}
+.item.done .nm b{text-decoration:line-through;text-decoration-color:#c9c1ae}
+
+/* ---------- table ---------- */
+.tblhint{display:none;font-size:11.5px;color:var(--muted);margin:0 0 6px;letter-spacing:.04em}
+@media(max-width:640px){.tblhint{display:block}}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:640px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #efe9dc;vertical-align:top}
+th{background:#f5f1e7;font-weight:600;font-size:12px;color:#5d5647;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{font-weight:600}
+.ok{color:#2f6d4f}
+.warn{color:#b4562f}
+
+/* ---------- meals ---------- */
+.day{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow)}
+.day-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(90deg,#f7f3ea,#fdfbf6)}
+.day-head .d{font-family:Georgia,serif;font-size:20px;color:var(--gold);line-height:1}
+.day-head h4{font-size:15.5px;margin:0}
+.day-head .place{font-size:12px;color:var(--muted)}
+.day-body{padding:6px 16px 14px}
+.meal{border-top:1px dashed #ece5d7;padding:11px 0}
+.meal:first-child{border-top:none}
+.meal .lbl{display:inline-block;font-size:11px;letter-spacing:.06em;padding:1px 8px;border-radius:5px;margin-right:8px;color:#fff;background:var(--pine-3);vertical-align:1px}
+.meal .lbl.l{background:var(--terra)}
+.meal .lbl.d{background:var(--steel)}
+.meal .ttl{font-weight:600;font-size:14.5px}
+.meal ul{margin:6px 0 0;padding-left:1.2em;font-size:13px;color:var(--ink-2)}
+.meal ul li{margin:2px 0}
+.meal .do{margin-top:6px;font-size:12.5px;color:#6a6353;background:#f8f5ec;border-radius:8px;padding:7px 10px}
+
+/* ---------- back ---------- */
+.back{display:flex;justify-content:center;margin:34px 0 10px}
+.back button{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 30px;border-radius:999px;
+  border:1px solid var(--pine);background:var(--pine);color:#f7f4ea;font-size:15px;cursor:pointer;
+  box-shadow:0 10px 22px -14px rgba(35,73,60,.8);transition:transform .15s,background .15s;
+}
+.back button:hover{background:#1c3d32;transform:translateY(-1px)}
+.back .arrow{transition:transform .2s}
+.back button:hover .arrow{transform:translateX(-3px)}
+
+footer{max-width:1000px;margin:0 auto;padding:26px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.9}
+footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.src-list{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}
+
+@media (max-width:640px){
+  main{padding:0 13px 48px}
+  .hero{padding:24px 18px 22px;border-radius:18px}
+  .hero .sub{font-size:13.5px}
+  .card{padding:18px}
+  .item{padding:9px 12px;gap:9px}
+  .item .pr{display:none}
+  .item .nm{font-size:13.5px}
+  .item .qty{font-size:12px;min-width:4.6em}
+  .sec-head h2{font-size:19px}
+}
+@media print{
+  .topbar,.home-btn,.back{display:none!important}
+  .view{display:block!important}
+  body{background:#fff}
+  .card,.batch,.mk-item,.day{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand"><span class="dot"></span>德瑞義 6 人團・自炊計畫</div>
+  <div class="spacer"></div>
+  <button class="home-btn" id="homeBtn" onclick="go('home')">← 主選單</button>
+</div>
+<main>
+<!-- ================= HOME ================= -->
+<section class="view active" id="home">
+  <div class="hero">
+    <div class="kicker">Munich Grocery Plan · 2027.01.28 – 02.08</div>
+    <h1>慕尼黑超市採購<br>瑞士自炊行動清單</h1>
+    <p class="sub">1/28–1/30 在慕尼黑一次買齊乾貨，1/31 琉森、2/4 因特拉肯分批補生鮮。8 天早餐、4 天高山午餐、4 天晚餐，6 人份、少牛肉、東方口味、平價好取得。</p>
+    <div class="chips">
+      <span class="chip"><b>6 位</b>成人（4 位 60+）</span>
+      <span class="chip"><b>8</b> 天早餐</span>
+      <span class="chip"><b>4</b> 天高山午餐</span>
+      <span class="chip"><b>4</b> 天晚餐</span>
+      <span class="chip">住宿 <b>1/31–2/8</b> 琉森＋因特拉肯</span>
+    </div>
+  </div>
+
+  <div class="menu-grid">
+    <a class="mcard t1" href="#markets" onclick="go('markets')">
+      <div class="num">01 / SUPERMARKETS</div>
+      <h3>超市選擇與可買食材</h3>
+      <p>飯店對面的 EDEKA、走路 10 分鐘的亞洲超市、車站旁的 Coop 與公寓同條街的 Migros，哪家買什麼最划算。</p>
+      <div class="meta"><span>8 家慕尼黑</span><span>4 家瑞士</span></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="mcard t2" href="#list" onclick="go('list')">
+      <div class="num">02 / SHOPPING LIST</div>
+      <h3>採購清單・份量與份數</h3>
+      <p>7 個採購批次、70 項食材，每項標明數量、可供幾人份與預估價格。可直接打勾，進度自動保存。</p>
+      <div class="meta"><span>可勾選</span><span>自動存檔</span><span>可列印</span></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="mcard t3" href="#storage" onclick="go('storage')">
+      <div class="num">03 / STORAGE</div>
+      <h3>保存方式與有效期限</h3>
+      <p>沒有冰箱的琉森飯店怎麼放？冬天窗台就是天然冰箱。冷藏、冷凍、常溫分類與開封後期限一次看。</p>
+      <div class="meta"><span>期限表</span><span>保溫罐 SOP</span><span>海關規定</span></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="mcard t4" href="#menu" onclick="go('menu')">
+      <div class="num">04 / COOKING</div>
+      <h3>各餐烹調方式</h3>
+      <p>8 天早餐、4 天保溫罐午餐、4 天熱食晚餐，含除夕圍爐鍋。每餐都有器具、時間與步驟。</p>
+      <div class="meta"><span>16 份菜單</span><span>含除夕</span></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="mcard t5" href="#gear" onclick="go('gear')">
+      <div class="num">05 / LUGGAGE</div>
+      <h3>行李空間與器具檢討</h3>
+      <p>食材體積重量估算、必帶器具清單、打包順序，以及回程怎麼把空間還給伴手禮。</p>
+      <div class="meta"><span>重量估算</span><span>打包策略</span></div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+  <div class="section">
+    <div class="sec-head"><span class="no">NOTE</span><h2>這份清單的三個前提</h2></div>
+    <div class="card">
+      <p style="font-size:14.5px;color:var(--ink-2)">
+        <b>一、乾貨在德國買，生鮮在瑞士買。</b>德國食品約比瑞士便宜三到五成，米、麵、罐頭、調味料、燕麥在慕尼黑採購；但起司、優格、鮮奶、肉品、葉菜保存期短，8 天份量不可能從 1/28 放到 2/7，因此 1/31 琉森、2/4 與 2/6 因特拉肯各補一次，這也是「分批分日購買」的真正理由。<br><br>
+        <b>二、晚餐安排在因特拉肯。</b>琉森 Waldstaetterhof 是一般飯店、沒有廚房，四個晚上照行程在市區用餐；因特拉肯住的是公寓（Rugenparkstrasse 19），有完整廚房，所以 2/4–2/7 四個晚餐自炊，剛好對上「4 天晚餐」。<br><br>
+        <b>三、午餐只做「高山日」。</b>2/1 瑞吉山、2/3 鐵力士山、2/5 少女峰、2/6 First，這四天山上餐飲貴又難吃，其餘天數午餐在城市裡解決。
+      </p>
+    </div>
+    <div class="note">
+      <b>先看這個：</b>1/31（日）抵達琉森時，瑞士一般超市已休息，但琉森車站內的 Coop 週日營業到 22:00，且就在飯店對面——當晚補給全靠它。反過來，2/7（日）因特拉肯全鎮休息，2/6（六）17:00 前必須把初二晚餐的菜買齊。
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= SUB VIEWS ================= -->
+<section class="view" id="markets"><div id="marketsBody"></div><div class="back"><button onclick="go('home')"><span class="arrow">←</span> 回到主選單</button></div></section>
+<section class="view" id="list"><div id="listBody"></div><div class="back"><button onclick="go('home')"><span class="arrow">←</span> 回到主選單</button></div></section>
+<section class="view" id="storage"><div id="storageBody"></div><div class="back"><button onclick="go('home')"><span class="arrow">←</span> 回到主選單</button></div></section>
+<section class="view" id="menu"><div id="menuBody"></div><div class="back"><button onclick="go('home')"><span class="arrow">←</span> 回到主選單</button></div></section>
+<section class="view" id="gear"><div id="gearBody"></div><div class="back"><button onclick="go('home')"><span class="arrow">←</span> 回到主選單</button></div></section>
+
+<footer>
+  <div><b style="color:#4b5a51">資料來源</b>（超市位置、營業時間與海關規定皆為 2026 年 12 月查詢，出發前請再確認一次）</div>
+  <div class="src-list">
+    <a href="https://www.hilton.com/en/hotels/muchxhx-hampton-munich-city-west/" target="_blank" rel="noopener">Hampton by Hilton Munich City West（Landsberger Str. 114）</a>
+    <a href="https://en.tripadvisor.com.hk/Hotel_Review-g187309-d14149849-Reviews-Hampton_by_Hilton_Munich_City_West-Munich_Upper_Bavaria_Bavaria.html" target="_blank" rel="noopener">飯店對面 EDEKA 與周邊超市（旅客評論）</a>
+    <a href="https://spot-notes.com/en/note/munich-asian-supermarket-guide-en/" target="_blank" rel="noopener">食全亞洲超市 All Asian Supermarkt（Theresienhöhe 5）</a>
+    <a href="https://www.in-muenchen.de/gastro/asia-markt.html" target="_blank" rel="noopener">Go Asia 慕尼黑分店（Stachus／中央車站）</a>
+    <a href="https://www.asiamarktcity.com/kontakt" target="_blank" rel="noopener">Asia Markt City（Elisenstraße 3）</a>
+    <a href="https://www.coop.ch/en/locations/coop-supermarkt-luzern-bahnhof/3705_POS" target="_blank" rel="noopener">Coop 琉森車站營業時間（週日至 22:00）</a>
+    <a href="https://migros-supermarket-interlaken.wheree.com/" target="_blank" rel="noopener">Migros Interlaken（Rugenparkstrasse 1）</a>
+    <a href="https://openhours.ch/spots/coop-interlaken-ost-interlaken-untere-bonigstrasse-8139a347bf" target="_blank" rel="noopener">Coop Interlaken Ost 營業時間</a>
+    <a href="https://www.migrolino.ch/de/standorte/migrolino-interlaken-west" target="_blank" rel="noopener">migrolino Interlaken West（每日 07:00–22:30）</a>
+    <a href="https://www.bazg.admin.ch/en/duty-free-allowances-foodstuffs-alcohol-and-tobacco" target="_blank" rel="noopener">瑞士海關免稅量（肉類 1kg／人／日）</a>
+    <a href="https://www.blv.admin.ch/en/foods-brought-into-the-country-by-travellers" target="_blank" rel="noopener">瑞士食安局：旅客攜帶食品規定</a>
+    <a href="https://rappn.ch/en/cross-border-grocery-shopping-germany" target="_blank" rel="noopener">德瑞邊境採購價格比較（德國低 30–50%）</a>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   資料層
+   ========================================================= */
+const MARKETS = [
+ {c:'de', f:'慕尼黑', n:'EDEKA（飯店正對面）', a:'Landsberger Str. 114 對面・步行 1 分鐘', h:'週一–六 07:00–20:00｜週日休', p:'中價位，品質好',
+  b:['切片起司、火雞胸冷切、熟火腿','現烤麵包與麵包捲、優格、鮮奶、奶油','燕麥片、玉米片、果醬、蜂蜜、即溶咖啡'],
+  t:'1/28 抵達當晚的第一站。營業到 20:00，先把 1/31–2/2 的早餐備齊；週日公休，1/30 前一定要買完。'},
+ {c:'de', f:'慕尼黑', n:'trinkgut（飯店旁 20 公尺）', a:'飲料批發倉庫，就在飯店隔壁', h:'週一–六 08:00–20:00｜週日休', p:'最便宜的水',
+  b:['礦泉水 1.5L×6 裝（約 €2.5–3）','氣泡水、果汁、啤酒'],
+  t:'水最重也最便宜，建議 1/30 去國王湖前才買，喝完空瓶沿路丟，不要扛進瑞士。'},
+ {c:'de', f:'慕尼黑', n:'dm 藥妝店（對面／隔壁街）', a:'Landsberger Str. 一帶，步行 2 分鐘', h:'週一–六 08:00–20:00｜週日休', p:'便宜',
+  b:['夾鏈袋、保鮮袋、廚房紙巾','小瓶洗碗精、濕紙巾、抹布','暖暖包、護手霜、簡易藥品'],
+  t:'食材分裝的袋子與標籤紙在這裡買最齊，價格也比超市低。'},
+ {c:'de', f:'慕尼黑', n:'Lidl（Landsberger Str. 380 一帶）', a:'步行 8–10 分鐘，或 S-Bahn 一站', h:'週一–六 07:00–20:00｜週日休', p:'折扣超市，最便宜',
+  b:['義大利麵、橄欖油、鹽、糖、雞湯塊','番茄糊、罐頭、保鮮膜、鋁箔紙','麵包、奶油、起司、雞蛋'],
+  t:'1/30 國王湖回程約 19:00 才到，太趕；改 1/29 晚上去，或 1/30 早上 07:00 開店先買 20 分鐘。'},
+ {c:'de', f:'慕尼黑', n:'ALDI Süd（Landsberger Str. 388）', a:'與 Lidl 相隔幾個門牌', h:'週一–六 07:00–20:00｜週日休', p:'最便宜',
+  b:['麵包、奶油、起司、雞蛋','堅果、能量棒、巧克力','衛生紙、保鮮袋'],
+  t:'和 Lidl 擇一即可，別兩家都跑；堅果與能量棒適合帶上山。'},
+ {c:'de', f:'慕尼黑', n:'食全亞洲超市 All Asian', a:'Forum Schwanthalerhöhe 地下樓・Theresienhöhe 5（約 700 公尺）', h:'週一–六 09:00–20:00｜週日休', p:'平價，亞洲貨最齊',
+  b:['泰國香米、壽司米、糯米','醬油、香油、烏醋、米酒','乾香菇、冬粉、海苔香鬆、味噌、泡菜、咖哩塊','即食粥、泡麵、調理包、豆腐'],
+  t:'離飯店最近的亞洲超市。1/29 從市區回來順路，一次把東方調味買齊，省得在瑞士用三倍價錢買。'},
+ {c:'de', f:'慕尼黑', n:'Go Asia（Stachus 地下街）', a:'Karlsplatz 卡爾廣場地下 passage', h:'週一–六 09:30–20:00', p:'平價',
+  b:['米、麵條、泡菜、味噌','湯包、海苔、罐頭','冷凍水餃、亞洲蔬菜'],
+  t:'1/28 下午行程就是卡爾廣場與老植物園，順手下去買，不必專程跑一趟。'},
+ {c:'de', f:'慕尼黑', n:'Asia Markt City（中央車站）', a:'Elisenstraße 3，Elisenhof 地下樓，Lidl 對面', h:'週一–六 09:00–20:00', p:'平價',
+  b:['米、乾貨、冷凍食品、調理包','亞洲蔬菜、豆製品'],
+  t:'1/31 早上 08:00 就要到中央車站，這家 09:00 才開，只能當 1/30 的備援名單。'},
+ {c:'ch', f:'琉森', n:'Coop 琉森車站店 ★', a:'Zentralstrasse 1，車站內，飯店正對面', h:'週一–六 06:00–22:00｜週日 07:00–22:00', p:'中價位',
+  b:['雞蛋、優格、鮮奶、奶油、起司片','麵包、水果、生菜、小黃瓜、番茄','烤雞與熟食（趕時間的救命選項）'],
+  t:'1/31 是週日，全琉森只有車站店還開著，而且是全鎮最晚關的。抵達當晚 20:00 前來採買最保險。'},
+ {c:'ch', f:'因特拉肯', n:'Migros 因特拉肯店 ★', a:'Rugenparkstrasse 1，與公寓同一條街，約 200 公尺', h:'週一–四 08:00–20:00｜週五 08:00–21:00｜週六 08:00–18:00｜週日休', p:'平價（M-Budget 自有品牌最省）',
+  b:['雞腿肉、豬五花、火鍋肉片、豬絞肉','板豆腐、蔬果、菇類、雞蛋','鮮奶、優格、麵包、起司'],
+  t:'2/4 抵達當晚的主採購點。週六隻到 18:00，2/6 要買初二晚餐的菜得提早。'},
+ {c:'ch', f:'因特拉肯', n:'Coop 因特拉肯東站店', a:'Untere Bönigstrasse 10，東站旁', h:'週一–五 08:00–19:00｜週六 08:00–17:00｜週日休', p:'中價位，起司種類多',
+  b:['蔬果、麵包、熟食、起司','沙拉、湯包、優格'],
+  t:'2/5、2/6 從少女峰與 First 回來會經過東站，順路補葉菜與麵包。'},
+ {c:'ch', f:'因特拉肯', n:'migrolino 因特拉肯西站', a:'Bahnhofstrasse 37，西站旁', h:'週一–五 06:00–22:00｜週六日 07:00–22:30', p:'便利商店價，較貴',
+  b:['鮮奶、麵包、雞蛋、水、零食'],
+  t:'週日全鎮休息時的救火隊。2/7 若缺蛋或牛奶，只有這裡能買。'}
+];
+
+const BATCHES = [
+ {id:'b1', tag:'1/28 四 晚', store:'EDEKA（飯店對面）＋ trinkgut', c:'de', note:'抵達日先補前三天的早餐與水。',
+  items:[
+   ['切片起司 Gouda／Emmental','400g × 2（800g）','32 人份',7.2,'€','早餐三明治、山上午餐夾麵包；買真空切片裝較耐放'],
+   ['火雞胸冷切','100g × 3','18 人份',4.8,'€','低脂、長輩好咬；避開牛肉'],
+   ['熟火腿','100g × 2','12 人份',3.2,'€','早餐與飯糰配料'],
+   ['原味優格','500g × 2','6 人份',2.8,'€','前兩天早餐，之後在瑞士補'],
+   ['保久乳 UHT','1L × 4','20 人份',4.4,'€','琉森房間沒有冰箱時的常溫庫存'],
+   ['燕麥片','500g × 1','12 人份',1.6,'€','隔夜燕麥、熱燕麥粥'],
+   ['玉米片','375g × 1','8 人份',1.8,'€','機動早餐'],
+   ['果醬','340g × 1','48 人份抹醬',1.9,'€','草莓或杏桃，長輩接受度高'],
+   ['花生醬','340g × 1','48 人份抹醬',2.6,'€','抹麵包、拌麵應急'],
+   ['蜂蜜','250g × 1','24 人份',3.6,'€','優格、燕麥、熱飲'],
+   ['黑麥麵包','750g × 1 條','12 人份',2.9,'€','只買兩天量，之後在瑞士買新鮮的'],
+   ['礦泉水','1.5L × 6','6 人 × 2 天',2.9,'€','trinkgut 買，最重但最便宜'],
+   ['即溶咖啡','200g × 1','約 60 杯',4.9,'€','房間熱水壺即可沖泡'],
+   ['紅茶包','50 入 × 1','50 杯',2.6,'€','長輩腸胃友善'],
+   ['砂糖','500g × 1','—',0.9,'€','咖啡、燕麥']
+  ]},
+ {id:'b2', tag:'1/29 五 傍晚', store:'食全亞洲超市（Forum B1）', c:'de', note:'回飯店順路，一次買齊東方調味與主食。',
+  items:[
+   ['泰國香米','2kg × 1','約 26 碗',4.9,'€','4 個晚餐＋2 個午餐的飯量'],
+   ['細麵／雞蛋麵','300g × 2','8 人份',2.4,'€','湯麵、乾拌麵'],
+   ['冬粉','3 束 × 1 包','6 人份',1.3,'€','圍爐鍋、湯品'],
+   ['乾香菇','50g × 1','8 人份',3.6,'€','雞湯、滷味香氣來源，輕且耐放'],
+   ['醬油','500ml × 1','—',2.3,'€','滷、炒、沾'],
+   ['香油','150ml × 1','—',2.9,'€','拌麵、湯提味'],
+   ['味噌','300g × 1','12 人份',2.6,'€','山上熱湯'],
+   ['咖哩塊','200g × 1','6 人份',2.9,'€','初一晚餐'],
+   ['韓式泡菜','500g × 1','6 人份',3.9,'€','泡菜豬肉、配飯'],
+   ['海苔香鬆','1 罐','12 人份',2.6,'€','飯糰、白飯'],
+   ['即食粥（沖泡式）','6 包','6 人份',6.0,'€','琉森高山午餐備案，只加熱水'],
+   ['罐頭番茄粒','400g × 2','12 人份',2.4,'€','義大利麵、湯底'],
+   ['罐頭鮪魚','3 罐','9 人份',3.6,'€','飯糰、沙拉，開罐即食'],
+   ['烏醋','150ml × 1','—',1.8,'€','沾醬、湯'],
+   ['白胡椒粉／五香粉','各 1 罐','—',2.2,'€','去腥、滷味']
+  ]},
+ {id:'b3', tag:'1/29 晚或 1/30 07:00', store:'Lidl／ALDI（Landsberger Str. 380 一帶）', c:'de', note:'油、鹽、耗材這類重又便宜的東西，最後一天再買。',
+  items:[
+   ['義大利麵','500g × 1','6 人份',0.9,'€','初二晚餐'],
+   ['橄欖油','500ml × 1','—',3.9,'€','煎炒、沙拉'],
+   ['鹽','500g × 1','—',0.5,'€','—'],
+   ['雞湯塊','6 入 × 1 盒','12 人份',1.2,'€','湯底、煮麵'],
+   ['番茄糊／義麵醬','400g × 1','6 人份',1.5,'€','肉醬'],
+   ['保鮮袋（中）','30 入 × 1','—',1.9,'€','分裝 6 人份'],
+   ['廚房紙巾','2 捲 × 1','—',2.2,'€','吸蔬菜水分、擦鍋'],
+   ['小瓶洗碗精','1 瓶','—',1.4,'€','公寓廚房必備'],
+   ['暖暖包','6 入 × 1','6 人',5.9,'€','山上備用，長輩優先']
+  ]},
+ {id:'b4', tag:'1/31 日 20:00 前', store:'Coop 琉森車站店（週日有開）', c:'ch', note:'抵達琉森當晚唯一可靠的補給，鮮食只買 2 天量。',
+  items:[
+   ['雞蛋','10 入 × 2','20 人份',7.6,'CHF','水煮蛋、炒蛋、湯'],
+   ['原味優格','500g × 2','6 人份',3.8,'CHF','早餐'],
+   ['鮮奶','1L × 2','8 人份',3.4,'CHF','—'],
+   ['全麥麵包','2 條','12 人份',5.2,'CHF','琉森飯店無廚房，買切片好抹的'],
+   ['水果（蘋果／香蕉／橘子）','2kg','12 人份',9.5,'CHF','耐放的優先'],
+   ['小黃瓜／番茄／生菜','1 組','6 人份',5.5,'CHF','冷食早餐配菜'],
+   ['奶油','250g × 1','16 人份',3.9,'CHF','抹麵包；放窗台即可'],
+   ['起司片','200g × 1','8 人份',4.9,'CHF','—']
+  ]},
+ {id:'b5', tag:'2/2 二 晚', store:'Coop 琉森車站店（第二次）', c:'ch', note:'只補三天內會吃完的量，避免放到壞。',
+  items:[
+   ['麵包','2 條','12 人份',5.2,'CHF','琉森每天早上買新鮮的'],
+   ['水果','2kg','12 人份',9.5,'CHF','—'],
+   ['鮮奶','2L','8 人份',3.4,'CHF','—'],
+   ['火雞／火腿冷切','200g','8 人份',5.9,'CHF','—'],
+   ['優格','500g × 2','6 人份',3.8,'CHF','—']
+  ]},
+ {id:'b6', tag:'2/4 四 傍晚', store:'Migros 因特拉肯（Rugenparkstrasse 1）', c:'ch', note:'公寓有廚房，四個晚餐的肉與菜在這裡一次買齊。',
+  items:[
+   ['雞腿肉（去骨）','1.2kg','8 人份',15.5,'CHF','燉、煎、咖哩；長輩好咬'],
+   ['豬五花／火鍋肉片','1kg','8 人份',16.0,'CHF','小年夜與除夕圍爐'],
+   ['豬絞肉','400g','4 人份',5.6,'CHF','肉醬、丸子'],
+   ['板豆腐','400g × 3','6 人份',5.7,'CHF','圍爐鍋、味噌湯'],
+   ['大白菜','1 顆（約 1kg）','6 人份',3.9,'CHF','耐放，圍爐主角'],
+   ['紅蘿蔔／洋蔥／馬鈴薯','各 1kg','12 人份',6.2,'CHF','常溫可放，底菜'],
+   ['菇類（金針菇＋鴻喜菇）','400g','6 人份',5.9,'CHF','—'],
+   ['葉菜（菠菜／青江菜）','600g','6 人份',5.5,'CHF','2 天內吃完'],
+   ['番茄','500g','6 人份',3.9,'CHF','—'],
+   ['甜椒／玉米筍','1 組','6 人份',4.9,'CHF','配色與口感'],
+   ['雞蛋','10 入','10 人份',3.9,'CHF','—'],
+   ['鮮奶＋優格','2L＋500g×2','12 人份',7.2,'CHF','—'],
+   ['起司＋火腿','各 200g','8 人份',9.5,'CHF','早餐與山上三明治'],
+   ['麵包＋吐司','2 條＋1 條','18 人份',7.4,'CHF','可冷凍保存'],
+   ['果汁','1L','6 人份',3.2,'CHF','除夕配飲'],
+   ['垃圾袋／海綿','1 組','—',4.5,'CHF','公寓退房前整理']
+  ]},
+ {id:'b7', tag:'2/6 六 17:00 前', store:'Coop 因特拉肯東站店', c:'ch', note:'2/7 週日全鎮休息，這是最後一次採買。',
+  items:[
+   ['麵包／吐司','2 條','12 人份',6.4,'CHF','初二與 2/8 早餐'],
+   ['水果','2kg','12 人份',9.5,'CHF','—'],
+   ['鮮奶','2L','8 人份',3.4,'CHF','—'],
+   ['葉菜＋菇 補貨','1 組','6 人份',8.5,'CHF','—'],
+   ['雞蛋','10 入','10 人份',3.9,'CHF','—'],
+   ['年糕／蘿蔔糕（亞洲貨架）','1 包','6 人份',5.9,'CHF','初一應景；缺貨改買薯餅']
+  ]}
+];
+
+const STORAGE = [
+ ['白米、麵條、冬粉','常溫陰涼，原包裝或夾鏈袋','6–12 個月','開封後 2 個月內吃完','最怕潮濕；分裝時擠出空氣，別放窗邊曬'],
+ ['乾香菇、海苔','密封罐＋乾燥劑','6–12 個月','3 個月','香味會跑掉，與咖啡分開放'],
+ ['罐頭（番茄、鮪魚）','常溫，避免撞擊','2 年','開罐後冷藏 2 天','最重，總量控制在 5 罐內'],
+ ['即食粥、泡麵','常溫','6 個月','當次用完','高山午餐的保險，別壓碎'],
+ ['咖哩塊、味噌','常溫；味噌開封後冷藏','12 個月','1 個月','味噌怕熱，別放行李底層靠暖氣'],
+ ['醬油、香油、烏醋','常溫陰涼','2 年','6 個月','液體請用夾鏈袋 double bag，防漏'],
+ ['燕麥片、玉米片','常溫密封','9–12 個月','1 個月','受潮會結塊，可放冰箱上層'],
+ ['即溶咖啡、茶包','常溫密封','18 個月','—','—'],
+ ['切片起司（真空）','冷藏 0–4°C','未開封 2–3 週','開封後 5–7 天','開封後用烘焙紙分隔＋夾鏈袋，避免發霉'],
+ ['奶油','冷藏','4–6 週','2 週','1 月歐洲室溫低，放窗台不會融化'],
+ ['保久乳 UHT','未開封常溫','3–6 個月','開封後冷藏 3 天','飯店沒冰箱時的唯一鮮奶替代品'],
+ ['優格','冷藏','未開封 2–3 週','開封後 2–3 天','離冰箱不要超過 30 分鐘'],
+ ['雞蛋','冷藏（歐洲常溫販售，冷藏更耐久）','3–4 週','—','不要洗；放原盒、小頭朝下'],
+ ['冷切火腿、火雞胸','冷藏','未開封 7–10 天','開封後 3 天','分裝小包，一次只開一包'],
+ ['生鮮雞豬肉','冷藏 1–2 天；冷凍 -18°C','冷凍 1–3 個月','—','2/4 買、2/6 前用完；多的當晚分裝冷凍'],
+ ['板豆腐','冷藏，泡水','未開封 2–3 週','開封後 2 天','每天換水可延長；冷凍會變凍豆腐，煮鍋剛好'],
+ ['葉菜（菠菜、青江菜）','冷藏，紙巾包＋袋','3–5 天','—','不要先洗；爛葉先挑掉'],
+ ['高麗菜、大白菜、根莖類','陰涼通風，不必冷藏','1–3 週','—','瑞士冬天陽台 0–5°C，是最天然的儲藏室'],
+ ['麵包','室溫 2–3 天；冷凍 1 個月','—','—','切片後冷凍，要吃的前一晚拿到窗台退冰']
+];
+
+const GEAR = [
+ ['1L 保溫悶燒罐 × 2–3','直徑 10cm、高 18cm','每個約 0.5kg','裝高山午餐；可互相套疊，回程裝紀念品'],
+ ['摺疊電煮鍋／旅行鍋 1 個','1L，600W','約 0.8kg','琉森飯店沒有廚房，煮湯麵、熱水、煮蛋都靠它（先確認飯店允許）'],
+ ['保冷袋＋冰寶 × 2','軟式 10L','0.4kg／個','1/31 跨國移動日裝起司、奶油、冷切肉'],
+ ['真空壓縮袋 × 2','衣物用','0.1kg','把 6 人份冬衣壓扁，騰出食材空間'],
+ ['夾鏈袋（大／中／小）','各 10 個','0.2kg','分裝 6 人份、防漏、裝垃圾'],
+ ['摺疊碗＋餐具 6 組','矽膠','共 0.6kg','保溫罐倒出來分食，長輩不必站著吃'],
+ ['小砧板＋水果刀','20cm','0.3kg','務必放託運行李'],
+ ['鹽／胡椒小罐、洗碗布','—','0.2kg','公寓廚房通常只有基本鍋具'],
+ ['保溫瓶 6 個（個人）','350ml','共 1.8kg','山上喝熱水，長輩必備']
+];
+
+const DAYS = [
+ {d:'2/1',w:'一',loc:'琉森・瑞吉山 Rigi',tag:'高山午餐日',
+  b:{t:'歐式冷早餐盤',n:'6 人份・15 分鐘（前一晚備）',
+     i:['麵包切片＋奶油、起司、火雞冷切','水煮蛋（前一晚用電煮鍋煮 8 分鐘）','原味優格＋蜂蜜＋香蕉','即溶咖啡／紅茶'],
+     do:'前一晚把蛋煮好放涼、麵包切好裝袋。早上只要擺盤與沖咖啡，6:50 以前就能出門趕 09:12 的船。'},
+  l:{t:'番茄蛋花湯麵（保溫罐）',n:'6 人份・20 分鐘',
+     i:['細麵 300g、罐頭番茄 1 罐、雞蛋 3 顆','高麗菜絲、蔥花（可省略）','雞湯塊 2 塊、鹽少許'],
+     do:'起床先煮一鍋：番茄＋湯塊煮滾 5 分鐘，下麵煮 3 分鐘，淋蛋花。裝罐前用沸水預熱罐身 5 分鐘，湯要維持 75°C 以上、裝八分滿。山上 -5°C，罐子放背包內層。'},
+  dn:{t:'琉森市區外食（照行程）',n:'—',i:['飯店無廚房，建議找車站周邊的 Migros 餐廳或義式餐館'],do:'若天候太冷不想出門，備案：電煮鍋煮味噌湯＋麵＋蛋，配麵包。'}},
+
+ {d:'2/2',w:'二',loc:'琉森・萊茵瀑布／沙夫豪森',tag:'城市日',
+  b:{t:'隔夜燕麥＋吐司',n:'6 人份・5 分鐘',
+     i:['燕麥片 300g＋保久乳或鮮奶 600ml，前一晚泡','吐司＋花生醬／果醬','水煮蛋 3 顆、橘子 6 顆'],
+     do:'前一晚把燕麥、牛奶、蜂蜜裝進保鮮盒放窗台（低溫發酵一夜）。早上零烹調，適合 08:00 出發。'},
+  l:{t:'城市午餐（外食）',n:'—',i:['沙夫豪森市區餐廳或火車站超市熟食'],do:'這天不必帶便當，把保溫罐留給明天鐵力士山。'},
+  dn:{t:'琉森市區外食（照行程）',n:'—',i:['建議：車站 Coop 熟食＋超市沙拉，回飯店吃'],do:'—'}},
+
+ {d:'2/3',w:'三',loc:'琉森・鐵力士山 Titlis',tag:'高山午餐日',
+  b:{t:'起司火腿三明治＋熱可可',n:'6 人份・15 分鐘',
+     i:['麵包 12 片、起司片 6、火雞冷切 150g','黃芥末／美乃滋少許','熱可可粉 6 杯（保溫瓶帶上車）'],
+     do:'三明治前一晚先組好、用烘焙紙包緊（比早上現做更不容易濕軟）。可可粉用保久乳沖，裝個人保溫瓶。'},
+  l:{t:'味噌雞肉蔬菜湯＋飯糰',n:'6 人份・25 分鐘',
+     i:['白飯（前一晚煮好）＋海苔香鬆＋罐頭鮪魚＝飯糰 6 顆','味噌 3 大匙、豆腐半盒、雞蛋 2 顆、菠菜一把','熱水 1.2L'],
+     do:'飯糰前一晚捏好、保鮮膜包緊。早上煮味噌湯（水滾後關火再放味噌，香氣才不會跑掉）裝罐；飯糰另外用夾鏈袋裝，吃的時候配湯。'},
+  dn:{t:'琉森市區外食（照行程）',n:'—',i:['下山後在英格堡或琉森車站吃'],do:'—'}},
+
+ {d:'2/4',w:'四',loc:'琉森 → 因特拉肯（小年夜）',tag:'移動日・晚餐自炊 1',
+  b:{t:'優格玉米片＋火車早餐',n:'6 人份・10 分鐘',
+     i:['優格 1kg＋玉米片＋水果','麵包夾起司，用烘焙紙包好帶上火車','保溫瓶裝熱咖啡'],
+     do:'把琉森冰箱清空：優格、鮮奶、水果全部吃掉或帶走。08:00 用餐、08:45 退房寄行李，09:00 上火車；麵包與水果留一份在車上配龍疆與布里恩茲湖景。'},
+  l:{t:'因特拉肯市區午餐',n:'—',i:['抵達東站後在市區用餐，順便去 Migros 採買'],do:'採買完先回公寓放冰箱，再出門去伊瑟爾特瓦爾德。'},
+  dn:{t:'香菇雞湯麵線＋蒜炒高麗菜',n:'6 人份・30 分鐘',
+     i:['雞腿肉 600g、乾香菇 6 朵（前一晚泡軟）','麵線 1 把、高麗菜半顆、蒜頭 5 瓣','鹽、香油、白胡椒'],
+     do:'香菇泡軟的水留著當湯底。雞腿煎香→加香菇與水煮 15 分鐘→下麵線。另一鍋蒜爆香炒高麗菜。小年夜吃熱湯麵，暖胃又好消化。'}},
+
+ {d:'2/5',w:'五',loc:'因特拉肯・少女峰（除夕）',tag:'高山午餐日・除夕圍爐',
+  b:{t:'熱燕麥粥＋炒蛋',n:'6 人份・15 分鐘',
+     i:['燕麥 300g＋鮮奶 800ml，煮 5 分鐘','雞蛋 4 顆炒散、麵包 12 片','橘子 6 顆（帶上山）'],
+     do:'08:00 要出門，燕麥粥前一晚把材料量好放保鮮盒，早上倒進鍋煮 5 分鐘即可。除夕早餐吃熱的，討個好彩頭。'},
+  l:{t:'咖哩雞肉飯（保溫罐雙層）',n:'6 人份・30 分鐘',
+     i:['白飯 6 碗（前一晚煮）','雞腿肉 500g、馬鈴薯 2 顆、紅蘿蔔 1 條、洋蔥 1 顆','咖哩塊 4 塊'],
+     do:'前一晚把咖哩煮好放涼冷藏（咖哩隔夜更入味），早上加熱裝罐、飯另外裝一層。少女峰 -8°C，這是最受歡迎的一餐。'},
+  dn:{t:'除夕圍爐鍋（團圓飯）',n:'6 人份・45 分鐘',
+     i:['湯底：雞湯塊＋乾香菇水＋少許醬油','豬五花火鍋肉片 600g、雞腿肉 300g、板豆腐 1.5 盒','大白菜 1 顆、金針菇、鴻喜菇、冬粉 3 束、丸子','配：年糕／蘿蔔糕、橘子、熱茶'],
+     do:'公寓廚房用深鍋或電磁爐邊煮邊吃。先下白菜與菇熬湯，再涮肉；長輩先吃，肉片切薄一點。飯後煮年糕當甜鹹收尾。六個人圍一鍋，是這趟旅程的年夜飯。'}},
+
+ {d:'2/6',w:'六',loc:'因特拉肯・First 登山（初一）',tag:'高山午餐日',
+  b:{t:'法式吐司＋水果盤',n:'6 人份・20 分鐘',
+     i:['吐司 12 片、雞蛋 3 顆＋鮮奶 200ml','奶油、蜂蜜／果醬','蘋果、香蕉'],
+     do:'初一早餐吃甜的。吐司沾蛋奶液，用奶油兩面煎到金黃，淋蜂蜜。前一天買的吐司若變硬，這做法剛好救回來。'},
+  l:{t:'香菇雞湯＋麵包（保溫罐）',n:'6 人份・25 分鐘',
+     i:['雞腿肉 400g、乾香菇 4 朵、紅蘿蔔 1 條','鹽、白胡椒','麵包或飯糰 6 份'],
+     do:'湯前一晚燉好，早上加熱裝罐。First 山上風大，熱湯比冷三明治實用；麵包另外裝袋沾湯吃。'},
+  dn:{t:'咖哩雞飯／水餃（初一）',n:'6 人份・30 分鐘',
+     i:['若 2/5 咖哩有剩：加熱配飯','否則：冷凍水餃或豬絞肉丸湯麵','燙青菜、味噌湯'],
+     do:'初一不動刀、不掃地是習俗，盡量用「加熱」完成這餐。若在亞洲超市買到冷凍水餃，這天煮水餃最應景。'}},
+
+ {d:'2/7',w:'日',loc:'因特拉肯・施皮茨／圖恩／伯恩（初二）',tag:'城市日',
+  b:{t:'清冰箱早餐',n:'6 人份・10 分鐘',
+     i:['剩下的麵包、起司、火腿','優格＋水果＋燕麥','咖啡／茶'],
+     do:'把冰箱裡不耐放的東西全部吃掉，出發前清空。'},
+  l:{t:'伯恩市區午餐（外食）',n:'—',i:['伯恩老城餐廳或市集攤位'],do:'這天不帶便當，輕鬆逛老城。'},
+  dn:{t:'番茄肉醬義大利麵＋沙拉',n:'6 人份・35 分鐘',
+     i:['豬絞肉 400g、番茄粒罐頭 1、番茄糊 1','洋蔥 1 顆、蒜 4 瓣、義大利麵 500g','生菜＋小黃瓜＋橄欖油醋'],
+     do:'洋蔥蒜爆香→絞肉炒散→罐頭番茄小火燉 20 分鐘→拌麵。這是旅程最後一晚的自炊，把剩下的食材用完，不留東西給策馬特。'}},
+
+ {d:'2/8',w:'一',loc:'因特拉肯 → 策馬特',tag:'移動日',
+  b:{t:'燕麥＋水果＋咖啡',n:'6 人份・10 分鐘',
+     i:['燕麥、鮮奶、香蕉、吐司'],do:'09:00 出發，早餐從簡。食材全部清空，保冷袋摺平收進行李。'},
+  l:{t:'因特拉肯市區午餐',n:'—',i:['移動前在車站附近用餐'],do:'之後策馬特、盧加諾都含早餐，自炊任務到此結束。'},
+  dn:{t:'策馬特市區晚餐（外食）',n:'—',i:['抵達後在市區用餐'],do:'—'}}
+];
+
+/* =========================================================
+   共用
+   ========================================================= */
+const $ = s => document.querySelector(s);
+const money = (v,c) => (c==='CHF'?'CHF ':'€') + v.toFixed(1);
+function go(id){
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active', v.id===id));
+  document.querySelectorAll('.topbar .home-btn').forEach(b=>b.style.display = id==='home'?'none':'inline-flex');
+  history.replaceState(null,'','#'+id);
+  window.scrollTo({top:0,behavior:'instant'});
+  if(id==='list') updateProgress();
+}
+
+/* =========================================================
+   01 超市
+   ========================================================= */
+function renderMarkets(){
+  const de = MARKETS.filter(m=>m.c==='de'), ch = MARKETS.filter(m=>m.c==='ch');
+  const card = m => `
+   <div class="mk-item">
+     <span class="flag${m.c==='ch'?' ch':''}">${m.f}</span>
+     <h4>${m.n}</h4>
+     <div class="addr">${m.a}</div>
+     <div class="kv"><span class="k">營業</span><span>${m.h}</span></div>
+     <div class="kv"><span class="k">價位</span><span>${m.p}</span></div>
+     <ul>${m.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+     <div class="tip">${m.t}</div>
+   </div>`;
+
+  $('#marketsBody').innerHTML = `
+  <div class="section">
+    <div class="sec-head"><span class="no">01</span><h2>超市選擇與可買食材</h2></div>
+    <p class="lede">採購策略是<strong>「乾貨在德國買、生鮮在瑞士買」</strong>。德國食品價格約比瑞士低三到五成，但米、麵、罐頭以外的東西撐不了八天，所以真正要跑的是「慕尼黑 3–4 家 ＋ 瑞士 4 家」。</p>
+
+    <div class="card">
+      <h3>為什麼不能全部在慕尼黑買？</h3>
+      <p style="font-size:14px;color:var(--ink-2)">兩個硬限制：<b>保鮮期</b>與<b>海關</b>。1/28 買的葉菜、優格、肉品到 2/5 已經壞了；而生鮮肉品帶進瑞士，每人每天只有 1 公斤免稅額，6 個人一趟就是 6 公斤上限，超量每公斤加收 CHF 17。所以慕尼黑買「放得住、價差大」的，瑞士買「放不住、要吃新鮮」的。</p>
+      <div class="note blue" style="margin-bottom:0">
+        <b>跨國帶食材的規定（2027 出發前請再確認）</b><br>
+        ‧ 每人每日免稅額 <b>CHF 150</b>，6 人同行額度很大，一般採購不會超過。<br>
+        ‧ 肉類與肉製品每人每日 <b>1 公斤</b>（含香腸、火腿、罐頭肉），奶油 1 公斤、食用油 5 公斤。<br>
+        ‧ 從德國（歐盟）帶動物性產品是允許的，生鮮蔬果自用適量可以；但<b>不可從非歐盟國家帶肉與奶</b>。<br>
+        ‧ 超量未申報罰款從 CHF 200 起跳，寧可少買、到瑞士再補。
+      </div>
+    </div>
+
+    <div class="sec-head"><span class="no">A</span><h2>慕尼黑・飯店周邊 8 家</h2></div>
+    <p class="lede">住宿 Hampton by Hilton Munich City West（Landsberger Str. 114），就在 Donnersbergerbrücke 站旁，全部步行或一站可達。</p>
+    <div class="mk">${de.map(card).join('')}</div>
+
+    <div class="note green" style="margin-top:16px">
+      <b>採購動線建議（配合既有行程，不多跑一趟）</b><br>
+      <b>1/28（四）晚</b>：抵達、放行李後 → 對面 EDEKA 買起司、火腿、優格、麵包（20:00 前）＋隔壁 trinkgut 買水。<br>
+      <b>1/29（五）</b>：白天行程在卡爾廣場與王宮，回程順路進 <b>Go Asia（Stachus 地下街）</b>，或搭兩站到 <b>食全亞洲超市</b> 買米與調味料。<br>
+      <b>1/30（六）</b>：國王湖全天，回程約 19:00，Lidl 只到 20:00 太趕 → <b>改 1/30 早上 07:00 開店先買 20 分鐘</b>，或 1/29 晚間一次解決。
+    </div>
+
+    <div class="sec-head"><span class="no">B</span><h2>瑞士・補貨 4 家</h2></div>
+    <p class="lede">琉森住 Waldstaetterhof（車站正對面，無廚房、不含早餐）；因特拉肯住 Apartment Alpegloggli（Rugenparkstrasse 19，有廚房）。</p>
+    <div class="mk">${ch.map(card).join('')}</div>
+
+    <div class="note">
+      <b>瑞士超市的三個常識</b><br>
+      ‧ <b>週日幾乎全關</b>：只有車站店（Coop Bahnhof Luzern、migrolino、Interlaken 東西站的小店）會開。<br>
+      ‧ <b>週六提早關</b>：Migros 因特拉肯 18:00、Coop 東站 17:00，別拖到傍晚。<br>
+      ‧ <b>袋子要錢</b>：自備購物袋，或把德國帶來的紙袋留著用。
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   02 清單
+   ========================================================= */
+const CART_KEY = 'de-cart-2027';
+let cart = {};
+try{ cart = JSON.parse(localStorage.getItem(CART_KEY)||'{}'); }catch(e){ cart = {}; }
+
+function totals(){
+  let eur=0, chf=0, n=0;
+  BATCHES.forEach(b=>b.items.forEach(it=>{ n++; if(it[4]==='CHF') chf+=it[3]; else eur+=it[3]; }));
+  return {eur,chf,n};
+}
+
+function renderList(){
+  const T = totals();
+  const twd = Math.round(T.eur*35 + T.chf*39);
+  const batchHtml = BATCHES.map(b=>{
+    const rows = b.items.map((it,i)=>{
+      const id = b.id+'-'+i;
+      const on = cart[id] ? ' checked' : '';
+      const cls = cart[id] ? ' done' : '';
+      return `<label class="item${cls}" data-id="${id}">
+        <input type="checkbox"${on} onchange="toggleItem(this,'${id}')">
+        <span class="nm"><b>${it[0]}</b><em>${it[5]}</em></span>
+        <span class="qty">${it[1]}<br><span style="color:#a89f8c;font-size:11px">${it[2]}</span></span>
+        <span class="pr">${money(it[3],it[4])}</span>
+      </label>`;
+    }).join('');
+    return `<div class="batch" data-batch="${b.id}">
+      <div class="batch-head">
+        <span class="when${b.c==='ch'?' ch':''}">${b.tag}</span>
+        <span class="where">${b.store}</span>
+        <span class="cnt" id="cnt-${b.id}">0 / ${b.items.length}</span>
+      </div>
+      <div style="font-size:12.5px;color:#7d7565;padding:8px 16px 0">${b.note}</div>
+      ${rows}
+    </div>`;
+  }).join('');
+
+  $('#listBody').innerHTML = `
+  <div class="section">
+    <div class="sec-head"><span class="no">02</span><h2>採購清單・份量與份數</h2></div>
+    <p class="lede">共 <b>${T.n} 項</b>、7 個批次。勾選會自動存在這台裝置，採買時直接當電子清單用；列印出來則是紙本版。</p>
+
+    <div class="card" style="display:flex;gap:22px;flex-wrap:wrap;background:linear-gradient(135deg,#fffdf9,#f7f3ea)">
+      <div><div style="font-size:11.5px;letter-spacing:.12em;color:#8a958d">德國採購</div><div style="font-family:Georgia,serif;font-size:24px;color:var(--terra)">€${T.eur.toFixed(1)}</div></div>
+      <div><div style="font-size:11.5px;letter-spacing:.12em;color:#8a958d">瑞士補貨</div><div style="font-family:Georgia,serif;font-size:24px;color:var(--steel)">CHF ${T.chf.toFixed(1)}</div></div>
+      <div><div style="font-size:11.5px;letter-spacing:.12em;color:#8a958d">合計約</div><div style="font-family:Georgia,serif;font-size:24px;color:var(--pine)">NT$ ${twd.toLocaleString()}</div></div>
+      <div style="flex:1;min-width:200px;font-size:12.5px;color:#7d7565;border-left:1px solid var(--line);padding-left:18px">
+        供 8 天早餐（48 人份）＋4 天高山午餐（24 人份）＋4 天晚餐（24 人份），共 <b>96 人餐</b>，平均每人每餐約 <b>NT$ ${Math.round(twd/96)}</b>。同樣 96 人餐在瑞士外食約需 CHF 2,000 以上。
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress">
+        <span id="pgTxt">已買 0 / ${T.n}</span>
+        <div class="bar"><i id="pgBar"></i></div>
+        <button onclick="window.print()" style="border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;font-size:11.5px;color:#8a958d;cursor:pointer">列印</button>
+        <button onclick="resetCart()" style="border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;font-size:11.5px;color:#8a958d;cursor:pointer">重設</button>
+      </div>
+    </div>
+
+    ${batchHtml}
+
+    <div class="note blue">
+      <b>份數怎麼看</b>：每個品項後面標的是「可供幾人份」。6 人團的算法是——早餐每人一份、午餐每人一份裝一個保溫罐、晚餐每人約 120g 肉＋200g 蔬菜＋1 碗飯。若當天有人不吃某樣，直接跳過，不必另備。
+    </div>
+    <div class="note">
+      <b>少牛、好咬、東方胃</b>：全清單<b>不含牛肉</b>；蛋白質以雞腿、豬五花、豬絞肉、雞蛋、豆腐為主。長輩牙口考量，肉類以「燉、煮、涮」為主，不做厚切牛排與硬麵包。
+    </div>
+  </div>`;
+  updateProgress();
+}
+
+function toggleItem(el,id){
+  cart[id] = el.checked;
+  el.closest('.item').classList.toggle('done', el.checked);
+  try{ localStorage.setItem(CART_KEY, JSON.stringify(cart)); }catch(e){}
+  updateProgress();
+}
+function updateProgress(){
+  let done=0, total=0;
+  BATCHES.forEach(b=>{
+    let d=0;
+    b.items.forEach((it,i)=>{ if(cart[b.id+'-'+i]) d++; });
+    const c = document.getElementById('cnt-'+b.id);
+    if(c) c.textContent = d+' / '+b.items.length;
+    done+=d; total+=b.items.length;
+  });
+  const t=$('#pgTxt'), bar=$('#pgBar');
+  if(t) t.textContent = '已買 '+done+' / '+total;
+  if(bar) bar.style.width = (total? done/total*100:0)+'%';
+}
+function resetCart(){
+  cart={}; try{ localStorage.removeItem(CART_KEY); }catch(e){}
+  document.querySelectorAll('.item').forEach(el=>{ el.classList.remove('done'); const i=el.querySelector('input'); if(i) i.checked=false; });
+  updateProgress();
+}
+
+/* =========================================================
+   03 保存
+   ========================================================= */
+function renderStorage(){
+  const rows = STORAGE.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="ok">${r[2]}</td><td>${r[3]}</td><td style="color:#6a6353">${r[4]}</td></tr>`).join('');
+  $('#storageBody').innerHTML = `
+  <div class="section">
+    <div class="sec-head"><span class="no">03</span><h2>保存方式與有效期限</h2></div>
+    <p class="lede">最大的變數不是期限，而是<strong>琉森那四個晚上沒有冰箱</strong>。這一頁把「常溫能放什麼、冷藏怎麼撐、沒冰箱怎麼辦」分開講清楚。</p>
+
+    <div class="note green">
+      <b>冬季旅行的最大優勢：室外就是冰箱。</b>1 月底琉森、因特拉肯白天約 -2～5°C。起司、奶油、優格、鮮奶裝進夾鏈袋，放在<b>窗台或陽台</b>（避免陽光直射、用袋子防鳥），可維持 0–8°C 一整晚。這是琉森沒有冰箱時的標準做法，比塞進洗手台冰塊實用得多。
+    </div>
+
+    <div class="tblhint">← 左右滑動看完整表格 →</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>品項</th><th>保存方式</th><th>未開封</th><th>開封後</th><th>注意</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+
+    <div class="sec-head"><span class="no">SOP</span><h2>三個關鍵動作</h2></div>
+    <div class="mk">
+      <div class="mk-item" style="box-shadow:var(--shadow)">
+        <h4>① 分裝成「6 人一餐」</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">買回來的 1kg 絞肉、500g 火雞胸，當晚就分成 6 人份小包、壓平排氣、貼標籤寫日期。公寓冷凍庫不大，壓平最好疊。原則：<b>一次只開一包</b>，開封後的東西不會再放回去。</p>
+      </div>
+      <div class="mk-item" style="box-shadow:var(--shadow)">
+        <h4>② 保溫罐預熱 SOP</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">裝食物前倒入沸水、蓋上 <b>5 分鐘</b>倒掉 → 裝入 <b>75°C 以上</b>的食物 → 只裝八分滿 → 立刻鎖緊。<b>4 小時內</b>吃完。山上 -10°C 時把罐子放背包內層、外層再包一件衣服，可多撐 1 小時。</p>
+      </div>
+      <div class="mk-item" style="box-shadow:var(--shadow)">
+        <h4>③ 移動日的保冷</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">1/31 琉森、2/4 因特拉肯都是移動日。起司、奶油、冷切肉放保冷袋＋冰寶（飯店製冰機或冰箱冷凍庫先凍），到站後<b>先回住宿放冰箱</b>再出門觀光，不要帶著走一整天。</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <b>該丟就丟的清單</b>：2/4 離開琉森前，優格、鮮奶、生菜、切好的水果一律清空；2/8 離開因特拉肯前，把葉菜、豆腐、開封的肉用完。跨國火車上不要帶著會壞的東西，這比省錢重要。
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   04 菜單
+   ========================================================= */
+function renderMenu(){
+  const meal = (cls,lbl,o)=>{
+    if(!o) return '';
+    return `<div class="meal">
+      <span class="lbl ${cls}">${lbl}</span><span class="ttl">${o.t}</span>
+      <span style="font-size:11.5px;color:var(--muted);margin-left:8px">${o.n}</span>
+      <ul>${o.i.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="do">${o.do}</div>
+    </div>`;
+  };
+  const days = DAYS.map(d=>`
+   <div class="day">
+     <div class="day-head">
+       <div class="d">${d.d}</div>
+       <div><h4>${d.w}｜${d.loc}</h4><div class="place">${d.tag}</div></div>
+     </div>
+     <div class="day-body">
+       ${meal('','早餐',d.b)}
+       ${meal('l','午餐',d.l)}
+       ${meal('d','晚餐',d.dn)}
+     </div>
+   </div>`).join('');
+
+  $('#menuBody').innerHTML = `
+  <div class="section">
+    <div class="sec-head"><span class="no">04</span><h2>各餐烹調方式</h2></div>
+    <p class="lede">原則：<strong>早餐吃冷食、午餐在早餐時裝罐、晚餐吃熱食</strong>。早餐多在前一晚備好，早上只做「加熱與裝罐」兩件事，才趕得上 08:00–09:00 的火車。</p>
+
+    <div class="card">
+      <h3>每天固定的 15 分鐘節奏</h3>
+      <p style="font-size:14px;color:var(--ink-2)">
+        <b>前一晚 21:00</b>｜煮隔天的飯或麵、滷蛋、切菜分裝、把優格與鮮奶放窗台。<br>
+        <b>當天 07:00</b>｜煮湯或咖哩、預熱保溫罐、裝罐、做三明治、沖咖啡。<br>
+        <b>07:40</b>｜早餐、洗碗、檢查保溫罐與水壺。<br>
+        <b>08:00</b>｜出門。
+      </p>
+      <div class="note" style="margin-bottom:0">
+        <b>山頂自助餐與保溫罐，擇一就好</b>：行程表在鐵力士山、少女峰、First 都排了山頂自助午餐（每人約 CHF 25–35）。保溫罐是「省錢＋吃得習慣」的方案，不是額外一餐；若當天想吃餐廳，就把保溫罐留到下午下山後當點心，別硬塞。
+      </div>
+      <div class="note blue" style="margin:10px 0 0">
+        <b>琉森沒有廚房怎麼辦？</b>2/1、2/3 兩天的高山午餐用「電煮鍋煮湯裝罐」；若飯店不允許用電器，改走備案：<b>即食粥 6 包＋保溫瓶熱水</b>，或在 1/31 晚於 Coop 買好烤雞與麵包，做成冷便當（起司、火腿、水果、堅果），熱飲另外裝保溫瓶。兩種都吃不慣的話，山頂都有自助餐（約 CHF 25–30／人）。
+      </div>
+    </div>
+
+    ${days}
+
+    <div class="note green">
+      <b>除夕與初一的安排</b>：2/5 除夕當天在少女峰，晚餐回公寓煮<b>圍爐鍋</b>；2/6 初一早餐做甜的法式吐司，晚餐盡量「加熱就能吃」— 煮水餃或加熱前一天的咖哩。出外旅行仍要有一點年味，這是清單裡最值得保留的一餐。
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   05 行李
+   ========================================================= */
+function renderGear(){
+  const gear = GEAR.map(g=>`<tr><td><b>${g[0]}</b></td><td>${g[1]}</td><td>${g[2]}</td><td style="color:#6a6353">${g[3]}</td></tr>`).join('');
+  $('#gearBody').innerHTML = `
+  <div class="section">
+    <div class="sec-head"><span class="no">05</span><h2>行李空間與器具檢討</h2></div>
+    <p class="lede">採購清單的乾貨總重約 <strong>12–14 公斤</strong>、體積約 <strong>28–32 公升</strong>，分給 6 個人是每人 2 公斤多。真正的問題不是重量，是「米與保溫罐很佔體積」。</p>
+
+    <div class="card">
+      <h3>體積與重量的現實檢查</h3>
+      <div class="tbl-wrap" style="border:none">
+        <table style="min-width:520px">
+          <thead><tr><th>項目</th><th>重量</th><th>體積</th><th>對策</th></tr></thead>
+          <tbody>
+            <tr><td>米 2kg</td><td>2.0kg</td><td>約 2.6L</td><td>倒進夾鏈袋壓平，塞進行李箱底部當緩衝</td></tr>
+            <tr><td>麵條・冬粉・乾香菇</td><td>1.0kg</td><td>約 4L（鬆）</td><td>拆外盒只留內袋，體積少一半</td></tr>
+            <tr><td>罐頭 5 罐</td><td>2.4kg</td><td>約 2L</td><td>最重，上限 5 罐，其餘到瑞士再買</td></tr>
+            <tr><td>調味料 6 瓶</td><td>3.1kg</td><td>約 3L</td><td>醬油換 300ml 小瓶；液體全部 double bag</td></tr>
+            <tr><td>燕麥・玉米片・咖啡・茶</td><td>1.6kg</td><td>約 5L</td><td>拆盒、原袋裝，不要帶玻璃罐</td></tr>
+            <tr><td>保溫罐 3 個</td><td>1.5kg</td><td>約 4L（空）</td><td>互相套疊，裡面塞襪子或茶包</td></tr>
+            <tr><td>電煮鍋 1 個</td><td>0.8kg</td><td>約 2L</td><td>只帶 1 個，兩家庭共用；琉森用完可留在行李</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px;color:var(--ink-2);margin-top:12px">合計：<b>約 12.4kg／28L</b>。六人分攤後每人多 2.1kg，長榮歐洲線託運 23kg×2 的額度綽綽有餘，但要留 3kg 給伴手禮。</p>
+    </div>
+
+    <div class="sec-head"><span class="no">A</span><h2>必帶器具</h2></div>
+    <div class="tblhint">← 左右滑動看完整表格 →</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>器具</th><th>規格</th><th>重量</th><th>說明</th></tr></thead>
+        <tbody>${gear}</tbody>
+      </table>
+    </div>
+
+    <div class="sec-head"><span class="no">B</span><h2>打包策略</h2></div>
+    <div class="mk">
+      <div class="mk-item" style="box-shadow:var(--shadow)"><h4>① 帶一個「會消失的袋子」</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">準備一個 20L 軟式行李袋裝食材，<b>不佔託運名額</b>（可摺平放行李箱）。食材吃完後袋子摺起來，回程剛好裝米蘭的戰利品。這是解決「行李只會變多」最簡單的一招。</p></div>
+      <div class="mk-item" style="box-shadow:var(--shadow)"><h4>② 衣物用真空壓縮袋</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">六個人的冬季外套、毛衣各佔 8–10L。用 2 個壓縮袋把冬衣壓到一半，1/28 在慕尼黑飯店就能空出約 15L 給食材。</p></div>
+      <div class="mk-item" style="box-shadow:var(--shadow)"><h4>③ 重物貼近輪子</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">米、罐頭、調味料放行李箱<b>靠輪子的下層</b>；保溫罐、麵包放上層。瑞士的火車月台與地鐵樓梯多，重心低才好推。</p></div>
+      <div class="mk-item" style="box-shadow:var(--shadow)"><h4>④ 不要在慕尼黑買水帶走</h4>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">9 公升的水是 9 公斤。1/31 上火車前喝光、空瓶丟棄，到琉森車站 Coop 再買。省下的重量換成起司更有價值。</p></div>
+    </div>
+
+    <div class="note">
+      <b>最後檢查</b>：刀子與電煮鍋一定要放<b>託運</b>；液體調味料裝夾鏈袋再包一層衣服；保溫罐上飛機前確認乾燥，避免異味。每次移動前，把 6 人份的食物重新分配給 6 個人的背包，不要讓同一個人扛全部。
+    </div>
+  </div>`;
+}
+
+/* =========================================================
+   初始化
+   ========================================================= */
+renderMarkets(); renderList(); renderStorage(); renderMenu(); renderGear();
+(function(){
+  const h = (location.hash||'').replace('#','');
+  if(h && document.getElementById(h)) go(h); else go('home');
+})();
+window.addEventListener('hashchange',()=>{
+  const h=(location.hash||'').replace('#','');
+  if(h && document.getElementById(h)) go(h);
+});
+</script>
+</body>
+</html>
